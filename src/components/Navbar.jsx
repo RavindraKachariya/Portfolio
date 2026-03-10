@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
-import { RiCodeSSlashLine } from "react-icons/ri";
+// import { RiCodeSSlashLine } from "react-icons/ri";
 
 const links = [
     { to: "/", label: "Home" },
@@ -38,8 +38,8 @@ const Navbar = () => {
     return (
         <nav
             className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled
-                    ? "bg-slate-950/90 backdrop-blur-lg border-b border-white/10"
-                    : "bg-transparent"
+                ? "bg-slate-950/90 backdrop-blur-lg border-b border-white/10"
+                : "bg-transparent"
                 }`}
         >
             <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
@@ -47,11 +47,11 @@ const Navbar = () => {
                 {/* Logo */}
                 <Link to="/" className="flex items-center gap-2">
                     <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-cyan-400 flex items-center justify-center">
-                        <RiCodeSSlashLine className="text-white text-sm" />
+                        RK
                     </div>
 
                     <span className="text-lg font-bold gradient-text">
-                        Ravindra.dev
+                        Ravindra Kachariya
                     </span>
                 </Link>
 
@@ -69,8 +69,9 @@ const Navbar = () => {
                     ))}
 
                     <a
-                        href="/Ravindra_Kachariya_CV.pdf"
-                        download
+                        href="https://drive.google.com/file/d/1rJ55gpCxF8Ltser2TH1b71Vx0ssX0CK8/view"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="btn-primary text-sm px-5 py-2"
                     >
                         Download CV
@@ -103,8 +104,8 @@ const Navbar = () => {
                                     key={link.to}
                                     to={link.to}
                                     className={`text-sm font-medium ${location.pathname === link.to
-                                            ? "text-indigo-400"
-                                            : "text-slate-400"
+                                        ? "text-indigo-400"
+                                        : "text-slate-400"
                                         }`}
                                 >
                                     {link.label}
@@ -112,8 +113,9 @@ const Navbar = () => {
                             ))}
 
                             <a
-                                href="/Ravindra_Kachariya_CV.pdf"
-                                download
+                                href="https://drive.google.com/file/d/1rJ55gpCxF8Ltser2TH1b71Vx0ssX0CK8/view"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="btn-primary text-sm text-center"
                             >
                                 Download CV

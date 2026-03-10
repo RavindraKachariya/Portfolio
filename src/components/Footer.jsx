@@ -31,7 +31,7 @@ const Footer = () => {
                             <span className="text-base md:text-lg font-bold gradient-text">Ravindra.dev</span>
                         </div>
                         <p className="text-slate-400 text-xs md:text-sm leading-relaxed">
-                            Full Stack Developer building modern, scalable web applications with a passion for clean code and great UX.
+                            Full Stack Developer building modern, scalable web applications with a passion for clean code
                         </p>
                     </div>
 
